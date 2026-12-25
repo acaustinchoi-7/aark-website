@@ -84,6 +84,16 @@ mark.on { background: color-mix(in srgb, var(--pen) 18%, transparent); }
 .stat dd { font-size: clamp(2.8rem, 7vw, 5rem); font-weight: 800; line-height: 1; letter-spacing: -.04em; }
 .stat dt { color: var(--soft); margin-top: 8px; line-height: 1.3; }
 
+#apart { display: grid; grid-template-columns: 1fr 1.4fr; gap: 32px clamp(32px, 6vw, 88px); align-items: start; padding-bottom: 0; }
+.lead p { font-size: 1.15rem; line-height: 1.5; color: var(--soft); margin: 18px 0 28px; max-width: 36ch; }
+.faces { display: flex; }
+.faces img { width: 76px; height: 76px; object-fit: cover; border-radius: 50%; border: 4px solid var(--desk); }
+.faces img + img { margin-left: -16px; }
+.reasons > div { padding: 20px 0; border-top: 1px solid #bccbce; }
+.reasons > div:last-child { border-bottom: 1px solid #bccbce; }
+.reasons dt { font-weight: 700; font-size: 1.25rem; line-height: 1.3; }
+.reasons dd { color: var(--soft); margin-top: 6px; max-width: 58ch; }
+
 /* Pricing cards: adapted from Uiverse.io by Yaya12085 (Cards/mean-vampirebat-50, MIT) */
 .plans { display: grid; grid-template-columns: 1fr 1.12fr 1fr; gap: 20px; margin-top: 36px; align-items: center; }
 .plan { display: flex; flex-direction: column; background: var(--paper); border-radius: 6px; padding: 28px; }
@@ -132,7 +142,7 @@ details p { max-width: 68ch; padding-bottom: 22px; color: var(--soft); }
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; padding-block: 20px; font-size: .9rem; color: #bccbce; background: var(--ink); border-top: 1px solid #45575a; }
 
 @media (max-width: 900px) {
-  .hero, #faq { grid-template-columns: minmax(0, 1fr); }
+  .hero, #apart, #faq { grid-template-columns: minmax(0, 1fr); }
   .plans { grid-template-columns: minmax(0, 1fr); }
   .plan.main { order: -1; padding-block: 28px; }
   .people { grid-template-columns: repeat(2, 1fr); }
